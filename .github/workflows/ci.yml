@@ -1,0 +1,15 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches:
+      - feature_test
+
+jobs:
+  conferir-modelo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir a mart de teste
+        run: test -f 2_data_warehouse/dw_bootcamp/models/mart/mart_delay_teste.sql
