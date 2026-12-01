@@ -3,12 +3,14 @@ dbt_packages/
 target/
 logs/
 profiles.yml
+.user.yml
 
 # Python
-_pycache_/
+__pycache__/
 *.pyc
-*.pyo 
+*.pyo
 .venv/
+.env
 *.egg-info/
 dist/
 build/
@@ -22,15 +24,3 @@ build/
 # os
 .DS_Store
 Thumbs.db
-
-
-
-
-
-.venv/
-.env
-dbt_packages/
-target/
-logs/
-.user.yml
-dbt_packages/
